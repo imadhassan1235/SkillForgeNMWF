@@ -2,10 +2,17 @@ import Link from "next/link";
 import { Container } from "@/components/ui/container";
 
 const footerLinks = [
-  { label: "Programs", href: "/#programs" },
-  { label: "Learning tracks", href: "/#tracks" },
-  { label: "About", href: "/#about" },
-  { label: "FAQs", href: "/#faq" },
+  { label: "Programs", href: "/programs" },
+  { label: "About", href: "/about" },
+  { label: "How it works", href: "/how-it-works" },
+  { label: "Experience", href: "/experience" },
+  { label: "Pricing", href: "/pricing" },
+  { label: "FAQs", href: "/faq" },
+  { label: "Contact", href: "/contact" },
+  { label: "Privacy", href: "/privacy" },
+  { label: "Terms", href: "/terms" },
+  { label: "Refund policy", href: "/refund-policy" },
+  { label: "Program policy", href: "/program-policy" },
 ];
 
 export function SiteFooter() {
